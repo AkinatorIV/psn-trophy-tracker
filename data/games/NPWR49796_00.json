@@ -3,9 +3,9 @@
   "game": {
     "name": "MOUSE: P.I. For Hire",
     "platform": "PS5",
-    "progress": 0,
+    "progress": 8,
     "npCommunicationId": "NPWR49796_00",
-    "earnedCount": 0,
+    "earnedCount": 5,
     "totalCount": 35,
     "trophies": [
       {
@@ -104,8 +104,8 @@
         "description": "Collect 5 comic strips.",
         "type": "bronze",
         "group": "default",
-        "earned": false,
-        "earnedDateTime": null
+        "earned": true,
+        "earnedDateTime": "2026-11-28T17:02:54Z"
       },
       {
         "id": 11,
@@ -194,8 +194,8 @@
         "description": "Upgrade one weapon to Tier 3.",
         "type": "bronze",
         "group": "default",
-        "earned": false,
-        "earnedDateTime": null
+        "earned": true,
+        "earnedDateTime": "2026-11-28T18:04:08Z"
       },
       {
         "id": 21,
@@ -239,8 +239,8 @@
         "description": "Collect 5 issues of the Mouseburg Herald.",
         "type": "bronze",
         "group": "default",
-        "earned": false,
-        "earnedDateTime": null
+        "earned": true,
+        "earnedDateTime": "2026-11-28T17:25:49Z"
       },
       {
         "id": 26,
@@ -266,8 +266,8 @@
         "description": "Collect 5 Baseball Cards.",
         "type": "bronze",
         "group": "default",
-        "earned": false,
-        "earnedDateTime": null
+        "earned": true,
+        "earnedDateTime": "2026-11-28T17:36:57Z"
       },
       {
         "id": 29,
@@ -320,10 +320,10 @@
         "description": "Kill 3 enemies with one shot.",
         "type": "silver",
         "group": "default",
-        "earned": false,
-        "earnedDateTime": null
+        "earned": true,
+        "earnedDateTime": "2026-11-28T17:55:26Z"
       }
     ]
   },
-  "updatedAt": "2026-11-10T23:11:56.886Z"
+  "updatedAt": "2026-11-28T18:30:58.689Z"
 }

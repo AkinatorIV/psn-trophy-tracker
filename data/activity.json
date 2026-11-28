@@ -2,6 +2,76 @@
   "psnId": "AkinatorII",
   "recent": [
     {
+      "earnedDateTime": "2026-11-28T18:04:08Z",
+      "game": {
+        "name": "MOUSE: P.I. For Hire",
+        "platform": "PS5",
+        "npCommunicationId": "NPWR49796_00"
+      },
+      "trophy": {
+        "id": 20,
+        "name": "This is My Boomstick!",
+        "type": "bronze",
+        "description": "Upgrade one weapon to Tier 3."
+      }
+    },
+    {
+      "earnedDateTime": "2026-11-28T17:55:26Z",
+      "game": {
+        "name": "MOUSE: P.I. For Hire",
+        "platform": "PS5",
+        "npCommunicationId": "NPWR49796_00"
+      },
+      "trophy": {
+        "id": 34,
+        "name": "Hole-y Trinity",
+        "type": "silver",
+        "description": "Kill 3 enemies with one shot."
+      }
+    },
+    {
+      "earnedDateTime": "2026-11-28T17:36:57Z",
+      "game": {
+        "name": "MOUSE: P.I. For Hire",
+        "platform": "PS5",
+        "npCommunicationId": "NPWR49796_00"
+      },
+      "trophy": {
+        "id": 28,
+        "name": "Starter Deck",
+        "type": "bronze",
+        "description": "Collect 5 Baseball Cards."
+      }
+    },
+    {
+      "earnedDateTime": "2026-11-28T17:25:49Z",
+      "game": {
+        "name": "MOUSE: P.I. For Hire",
+        "platform": "PS5",
+        "npCommunicationId": "NPWR49796_00"
+      },
+      "trophy": {
+        "id": 25,
+        "name": "Paper Person",
+        "type": "bronze",
+        "description": "Collect 5 issues of the Mouseburg Herald."
+      }
+    },
+    {
+      "earnedDateTime": "2026-11-28T17:02:54Z",
+      "game": {
+        "name": "MOUSE: P.I. For Hire",
+        "platform": "PS5",
+        "npCommunicationId": "NPWR49796_00"
+      },
+      "trophy": {
+        "id": 10,
+        "name": "Comic Relief",
+        "type": "bronze",
+        "description": "Collect 5 comic strips."
+      }
+    },
+    {
       "earnedDateTime": "2026-11-13T16:53:12Z",
       "game": {
         "name": "Call of Duty® Modern Warfare® II",
@@ -3430,77 +3500,7 @@
         "type": "bronze",
         "description": "Evolve the Santa Water."
       }
-    },
-    {
-      "earnedDateTime": "2026-08-29T16:07:39Z",
-      "game": {
-        "name": "Vampire Survivors",
-        "platform": "PS5",
-        "npCommunicationId": "NPWR42963_00"
-      },
-      "trophy": {
-        "id": 68,
-        "name": "XI - Waltz of Pearls",
-        "type": "bronze",
-        "description": "Reach Level 50 with Imelda."
-      }
-    },
-    {
-      "earnedDateTime": "2026-08-29T16:07:39Z",
-      "game": {
-        "name": "Vampire Survivors",
-        "platform": "PS5",
-        "npCommunicationId": "NPWR42963_00"
-      },
-      "trophy": {
-        "id": 126,
-        "name": "Poe Ratcho",
-        "type": "bronze",
-        "description": "Get Garlic to Level 7."
-      }
-    },
-    {
-      "earnedDateTime": "2026-08-29T16:07:38Z",
-      "game": {
-        "name": "Vampire Survivors",
-        "platform": "PS5",
-        "npCommunicationId": "NPWR42963_00"
-      },
-      "trophy": {
-        "id": 8,
-        "name": "Dairy Plant",
-        "type": "bronze",
-        "description": "Reach Level 40 in the Inlaid Library."
-      }
-    },
-    {
-      "earnedDateTime": "2026-08-29T16:07:38Z",
-      "game": {
-        "name": "Vampire Survivors",
-        "platform": "PS5",
-        "npCommunicationId": "NPWR42963_00"
-      },
-      "trophy": {
-        "id": 90,
-        "name": "Pentagram",
-        "type": "bronze",
-        "description": "Survive 20 minutes with any character."
-      }
-    },
-    {
-      "earnedDateTime": "2026-08-29T16:07:38Z",
-      "game": {
-        "name": "Vampire Survivors",
-        "platform": "PS5",
-        "npCommunicationId": "NPWR42963_00"
-      },
-      "trophy": {
-        "id": 121,
-        "name": "Candelabrador",
-        "type": "bronze",
-        "description": "Get Santa Water to Level 4."
-      }
     }
   ],
-  "updatedAt": "2026-11-13T21:49:50.477Z"
+  "updatedAt": "2026-11-28T18:30:58.702Z"
 }
