@@ -3,9 +3,9 @@
   "game": {
     "name": "MOUSE: P.I. For Hire",
     "platform": "PS5",
-    "progress": 8,
+    "progress": 23,
     "npCommunicationId": "NPWR49796_00",
-    "earnedCount": 5,
+    "earnedCount": 12,
     "totalCount": 35,
     "trophies": [
       {
@@ -50,8 +50,8 @@
         "description": "Kill 20 enemies in a single playthrough by throwing/kicking explosive barrels.",
         "type": "silver",
         "group": "default",
-        "earned": false,
-        "earnedDateTime": null
+        "earned": true,
+        "earnedDateTime": "2026-11-29T16:00:16Z"
       },
       {
         "id": 5,
@@ -59,8 +59,8 @@
         "description": "Collect 10 Baseball Cards.",
         "type": "bronze",
         "group": "default",
-        "earned": false,
-        "earnedDateTime": null
+        "earned": true,
+        "earnedDateTime": "2026-11-29T16:36:38Z"
       },
       {
         "id": 6,
@@ -203,8 +203,8 @@
         "description": "Kill 5 enemies in 10 seconds.",
         "type": "bronze",
         "group": "default",
-        "earned": false,
-        "earnedDateTime": null
+        "earned": true,
+        "earnedDateTime": "2026-11-29T15:08:31Z"
       },
       {
         "id": 22,
@@ -212,8 +212,8 @@
         "description": "Collect 10 issues of the Mouseburg Herald.",
         "type": "bronze",
         "group": "default",
-        "earned": false,
-        "earnedDateTime": null
+        "earned": true,
+        "earnedDateTime": "2026-11-29T15:14:59Z"
       },
       {
         "id": 23,
@@ -230,8 +230,8 @@
         "description": "Collect 10 comic strips.",
         "type": "bronze",
         "group": "default",
-        "earned": false,
-        "earnedDateTime": null
+        "earned": true,
+        "earnedDateTime": "2026-11-29T15:23:05Z"
       },
       {
         "id": 25,
@@ -284,8 +284,8 @@
         "description": "Kill 10 enemies in 20 seconds. M-m-muenster Kill!",
         "type": "silver",
         "group": "default",
-        "earned": false,
-        "earnedDateTime": null
+        "earned": true,
+        "earnedDateTime": "2026-11-29T15:38:02Z"
       },
       {
         "id": 31,
@@ -293,8 +293,8 @@
         "description": "Crush 20 enemies with heavy objects in a single playthrough.",
         "type": "silver",
         "group": "default",
-        "earned": false,
-        "earnedDateTime": null
+        "earned": true,
+        "earnedDateTime": "2026-11-29T16:41:21Z"
       },
       {
         "id": 32,
@@ -325,5 +325,5 @@
       }
     ]
   },
-  "updatedAt": "2026-11-28T18:30:58.689Z"
+  "updatedAt": "2026-11-29T21:26:30.134Z"
 }

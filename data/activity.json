@@ -2,6 +2,104 @@
   "psnId": "AkinatorII",
   "recent": [
     {
+      "earnedDateTime": "2026-11-29T16:41:21Z",
+      "game": {
+        "name": "MOUSE: P.I. For Hire",
+        "platform": "PS5",
+        "npCommunicationId": "NPWR49796_00"
+      },
+      "trophy": {
+        "id": 31,
+        "name": "Spike-D 16 TONS",
+        "type": "silver",
+        "description": "Crush 20 enemies with heavy objects in a single playthrough."
+      }
+    },
+    {
+      "earnedDateTime": "2026-11-29T16:36:38Z",
+      "game": {
+        "name": "MOUSE: P.I. For Hire",
+        "platform": "PS5",
+        "npCommunicationId": "NPWR49796_00"
+      },
+      "trophy": {
+        "id": 5,
+        "name": "Babe Got Bat",
+        "type": "bronze",
+        "description": "Collect 10 Baseball Cards."
+      }
+    },
+    {
+      "earnedDateTime": "2026-11-29T16:00:16Z",
+      "game": {
+        "name": "MOUSE: P.I. For Hire",
+        "platform": "PS5",
+        "npCommunicationId": "NPWR49796_00"
+      },
+      "trophy": {
+        "id": 4,
+        "name": "Boom Town",
+        "type": "silver",
+        "description": "Kill 20 enemies in a single playthrough by throwing/kicking explosive barrels."
+      }
+    },
+    {
+      "earnedDateTime": "2026-11-29T15:38:02Z",
+      "game": {
+        "name": "MOUSE: P.I. For Hire",
+        "platform": "PS5",
+        "npCommunicationId": "NPWR49796_00"
+      },
+      "trophy": {
+        "id": 30,
+        "name": "M-m-muenster Kill!",
+        "type": "silver",
+        "description": "Kill 10 enemies in 20 seconds. M-m-muenster Kill!"
+      }
+    },
+    {
+      "earnedDateTime": "2026-11-29T15:23:05Z",
+      "game": {
+        "name": "MOUSE: P.I. For Hire",
+        "platform": "PS5",
+        "npCommunicationId": "NPWR49796_00"
+      },
+      "trophy": {
+        "id": 24,
+        "name": "Extremely Graphic Novel",
+        "type": "bronze",
+        "description": "Collect 10 comic strips."
+      }
+    },
+    {
+      "earnedDateTime": "2026-11-29T15:14:59Z",
+      "game": {
+        "name": "MOUSE: P.I. For Hire",
+        "platform": "PS5",
+        "npCommunicationId": "NPWR49796_00"
+      },
+      "trophy": {
+        "id": 22,
+        "name": "Cover to Cover",
+        "type": "bronze",
+        "description": "Collect 10 issues of the Mouseburg Herald."
+      }
+    },
+    {
+      "earnedDateTime": "2026-11-29T15:08:31Z",
+      "game": {
+        "name": "MOUSE: P.I. For Hire",
+        "platform": "PS5",
+        "npCommunicationId": "NPWR49796_00"
+      },
+      "trophy": {
+        "id": 21,
+        "name": "Goud’em!",
+        "type": "bronze",
+        "description": "Kill 5 enemies in 10 seconds."
+      }
+    },
+    {
       "earnedDateTime": "2026-11-28T18:04:08Z",
       "game": {
         "name": "MOUSE: P.I. For Hire",
@@ -3402,105 +3500,7 @@
         "type": "bronze",
         "description": "Find the Ars Gouda."
       }
-    },
-    {
-      "earnedDateTime": "2026-08-29T16:29:46Z",
-      "game": {
-        "name": "Vampire Survivors",
-        "platform": "PS5",
-        "npCommunicationId": "NPWR42963_00"
-      },
-      "trophy": {
-        "id": 136,
-        "name": "Mindbender",
-        "type": "bronze",
-        "description": "Fill 50 entries in the Collection."
-      }
-    },
-    {
-      "earnedDateTime": "2026-08-29T16:08:14Z",
-      "game": {
-        "name": "Vampire Survivors",
-        "platform": "PS5",
-        "npCommunicationId": "NPWR42963_00"
-      },
-      "trophy": {
-        "id": 84,
-        "name": "Il Molise",
-        "type": "bronze",
-        "description": "Unlock Hyper mode for any normal stage."
-      }
-    },
-    {
-      "earnedDateTime": "2026-08-29T16:07:39Z",
-      "game": {
-        "name": "Vampire Survivors",
-        "platform": "PS5",
-        "npCommunicationId": "NPWR42963_00"
-      },
-      "trophy": {
-        "id": 4,
-        "name": "Hyper Inlaid Library",
-        "type": "silver",
-        "description": "Defeat the Hag in the Inlaid Library."
-      }
-    },
-    {
-      "earnedDateTime": "2026-08-29T16:07:39Z",
-      "game": {
-        "name": "Vampire Survivors",
-        "platform": "PS5",
-        "npCommunicationId": "NPWR42963_00"
-      },
-      "trophy": {
-        "id": 44,
-        "name": "Soul Eater",
-        "type": "bronze",
-        "description": "Evolve the Garlic."
-      }
-    },
-    {
-      "earnedDateTime": "2026-08-29T16:07:39Z",
-      "game": {
-        "name": "Vampire Survivors",
-        "platform": "PS5",
-        "npCommunicationId": "NPWR42963_00"
-      },
-      "trophy": {
-        "id": 45,
-        "name": "Unholy Vespers",
-        "type": "bronze",
-        "description": "Evolve the King Bible."
-      }
-    },
-    {
-      "earnedDateTime": "2026-08-29T16:07:39Z",
-      "game": {
-        "name": "Vampire Survivors",
-        "platform": "PS5",
-        "npCommunicationId": "NPWR42963_00"
-      },
-      "trophy": {
-        "id": 48,
-        "name": "Holy Wand",
-        "type": "bronze",
-        "description": "Evolve the Magic Wand."
-      }
-    },
-    {
-      "earnedDateTime": "2026-08-29T16:07:39Z",
-      "game": {
-        "name": "Vampire Survivors",
-        "platform": "PS5",
-        "npCommunicationId": "NPWR42963_00"
-      },
-      "trophy": {
-        "id": 50,
-        "name": "La Borra",
-        "type": "bronze",
-        "description": "Evolve the Santa Water."
-      }
     }
   ],
-  "updatedAt": "2026-11-28T18:30:58.702Z"
+  "updatedAt": "2026-11-29T21:26:30.153Z"
 }
