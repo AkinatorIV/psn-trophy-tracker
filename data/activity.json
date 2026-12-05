@@ -2,6 +2,20 @@
   "psnId": "AkinatorII",
   "recent": [
     {
+      "earnedDateTime": "2026-12-05T17:17:32Z",
+      "game": {
+        "name": "MOUSE: P.I. For Hire",
+        "platform": "PS5",
+        "npCommunicationId": "NPWR49796_00"
+      },
+      "trophy": {
+        "id": 23,
+        "name": "Our Lesser Brothers",
+        "type": "silver",
+        "description": "Wrap up the Shrew Shortage case."
+      }
+    },
+    {
       "earnedDateTime": "2026-12-04T23:01:51Z",
       "game": {
         "name": "MOUSE: P.I. For Hire",
@@ -3486,21 +3500,7 @@
         "type": "bronze",
         "description": "Evolve the Runetracer."
       }
-    },
-    {
-      "earnedDateTime": "2026-08-29T18:47:21Z",
-      "game": {
-        "name": "Vampire Survivors",
-        "platform": "PS5",
-        "npCommunicationId": "NPWR42963_00"
-      },
-      "trophy": {
-        "id": 91,
-        "name": "Lama",
-        "type": "silver",
-        "description": "Survive 20 minutes with at least +10% Curse."
-      }
     }
   ],
-  "updatedAt": "2026-12-05T00:50:47.076Z"
+  "updatedAt": "2026-12-05T17:26:20.687Z"
 }

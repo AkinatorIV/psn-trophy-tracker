@@ -3,9 +3,9 @@
   "game": {
     "name": "MOUSE: P.I. For Hire",
     "platform": "PS5",
-    "progress": 35,
+    "progress": 38,
     "npCommunicationId": "NPWR49796_00",
-    "earnedCount": 17,
+    "earnedCount": 18,
     "totalCount": 35,
     "trophies": [
       {
@@ -221,8 +221,8 @@
         "description": "Wrap up the Shrew Shortage case.",
         "type": "silver",
         "group": "default",
-        "earned": false,
-        "earnedDateTime": null
+        "earned": true,
+        "earnedDateTime": "2026-12-05T17:17:32Z"
       },
       {
         "id": 24,
@@ -325,5 +325,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-05T00:50:47.051Z"
+  "updatedAt": "2026-12-05T17:26:20.674Z"
 }
