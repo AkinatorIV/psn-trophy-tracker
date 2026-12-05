@@ -3,9 +3,9 @@
   "game": {
     "name": "MOUSE: P.I. For Hire",
     "platform": "PS5",
-    "progress": 23,
+    "progress": 35,
     "npCommunicationId": "NPWR49796_00",
-    "earnedCount": 12,
+    "earnedCount": 17,
     "totalCount": 35,
     "trophies": [
       {
@@ -95,8 +95,8 @@
         "description": "Clock a BMP agitator right in the snout.",
         "type": "bronze",
         "group": "default",
-        "earned": false,
-        "earnedDateTime": null
+        "earned": true,
+        "earnedDateTime": "2026-12-04T23:01:51Z"
       },
       {
         "id": 10,
@@ -113,8 +113,8 @@
         "description": "Complete 5 side jobs.",
         "type": "bronze",
         "group": "default",
-        "earned": false,
-        "earnedDateTime": null
+        "earned": true,
+        "earnedDateTime": "2026-12-04T21:06:30Z"
       },
       {
         "id": 12,
@@ -131,8 +131,8 @@
         "description": "Blast 20 enemies in a single playthrough by shooting at explosive barrels.",
         "type": "silver",
         "group": "default",
-        "earned": false,
-        "earnedDateTime": null
+        "earned": true,
+        "earnedDateTime": "2026-12-04T19:40:52Z"
       },
       {
         "id": 14,
@@ -176,8 +176,8 @@
         "description": "Kick the Wallop Bay shark till it drops the license plate.",
         "type": "silver",
         "group": "default",
-        "earned": false,
-        "earnedDateTime": null
+        "earned": true,
+        "earnedDateTime": "2026-12-04T19:35:41Z"
       },
       {
         "id": 19,
@@ -185,8 +185,8 @@
         "description": "Find key clues in the Shrew Shortage case.",
         "type": "silver",
         "group": "default",
-        "earned": false,
-        "earnedDateTime": null
+        "earned": true,
+        "earnedDateTime": "2026-12-04T22:59:21Z"
       },
       {
         "id": 20,
@@ -325,5 +325,5 @@
       }
     ]
   },
-  "updatedAt": "2026-11-29T21:26:30.134Z"
+  "updatedAt": "2026-12-05T00:50:47.051Z"
 }

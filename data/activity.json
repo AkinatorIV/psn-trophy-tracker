@@ -2,6 +2,76 @@
   "psnId": "AkinatorII",
   "recent": [
     {
+      "earnedDateTime": "2026-12-04T23:01:51Z",
+      "game": {
+        "name": "MOUSE: P.I. For Hire",
+        "platform": "PS5",
+        "npCommunicationId": "NPWR49796_00"
+      },
+      "trophy": {
+        "id": 9,
+        "name": "Herr Flick of the Wrist",
+        "type": "bronze",
+        "description": "Clock a BMP agitator right in the snout."
+      }
+    },
+    {
+      "earnedDateTime": "2026-12-04T22:59:21Z",
+      "game": {
+        "name": "MOUSE: P.I. For Hire",
+        "platform": "PS5",
+        "npCommunicationId": "NPWR49796_00"
+      },
+      "trophy": {
+        "id": 19,
+        "name": "Secrets of the Shrew Shortage",
+        "type": "silver",
+        "description": "Find key clues in the Shrew Shortage case."
+      }
+    },
+    {
+      "earnedDateTime": "2026-12-04T21:06:30Z",
+      "game": {
+        "name": "MOUSE: P.I. For Hire",
+        "platform": "PS5",
+        "npCommunicationId": "NPWR49796_00"
+      },
+      "trophy": {
+        "id": 11,
+        "name": "Dime Novel Sleuth",
+        "type": "bronze",
+        "description": "Complete 5 side jobs."
+      }
+    },
+    {
+      "earnedDateTime": "2026-12-04T19:40:52Z",
+      "game": {
+        "name": "MOUSE: P.I. For Hire",
+        "platform": "PS5",
+        "npCommunicationId": "NPWR49796_00"
+      },
+      "trophy": {
+        "id": 13,
+        "name": "Firestarter",
+        "type": "silver",
+        "description": "Blast 20 enemies in a single playthrough by shooting at explosive barrels."
+      }
+    },
+    {
+      "earnedDateTime": "2026-12-04T19:35:41Z",
+      "game": {
+        "name": "MOUSE: P.I. For Hire",
+        "platform": "PS5",
+        "npCommunicationId": "NPWR49796_00"
+      },
+      "trophy": {
+        "id": 18,
+        "name": "Quint’s Delight",
+        "type": "silver",
+        "description": "Kick the Wallop Bay shark till it drops the license plate."
+      }
+    },
+    {
       "earnedDateTime": "2026-11-29T16:41:21Z",
       "game": {
         "name": "MOUSE: P.I. For Hire",
@@ -3430,77 +3500,7 @@
         "type": "silver",
         "description": "Survive 20 minutes with at least +10% Curse."
       }
-    },
-    {
-      "earnedDateTime": "2026-08-29T18:47:21Z",
-      "game": {
-        "name": "Vampire Survivors",
-        "platform": "PS5",
-        "npCommunicationId": "NPWR42963_00"
-      },
-      "trophy": {
-        "id": 124,
-        "name": "Ebony Wings",
-        "type": "bronze",
-        "description": "Get Peachone to Level 7."
-      }
-    },
-    {
-      "earnedDateTime": "2026-08-29T18:47:20Z",
-      "game": {
-        "name": "Vampire Survivors",
-        "platform": "PS5",
-        "npCommunicationId": "NPWR42963_00"
-      },
-      "trophy": {
-        "id": 119,
-        "name": "Arca",
-        "type": "bronze",
-        "description": "Get Fire Wand to Level 4."
-      }
-    },
-    {
-      "earnedDateTime": "2026-08-29T18:47:20Z",
-      "game": {
-        "name": "Vampire Survivors",
-        "platform": "PS5",
-        "npCommunicationId": "NPWR42963_00"
-      },
-      "trophy": {
-        "id": 122,
-        "name": "Porta",
-        "type": "bronze",
-        "description": "Get Lightning Ring to Level 4."
-      }
-    },
-    {
-      "earnedDateTime": "2026-08-29T16:29:46Z",
-      "game": {
-        "name": "Vampire Survivors",
-        "platform": "PS5",
-        "npCommunicationId": "NPWR42963_00"
-      },
-      "trophy": {
-        "id": 10,
-        "name": "Milky Way Map",
-        "type": "bronze",
-        "description": "Find the Milky Way Map."
-      }
-    },
-    {
-      "earnedDateTime": "2026-08-29T16:29:46Z",
-      "game": {
-        "name": "Vampire Survivors",
-        "platform": "PS5",
-        "npCommunicationId": "NPWR42963_00"
-      },
-      "trophy": {
-        "id": 32,
-        "name": "Ars Gouda",
-        "type": "bronze",
-        "description": "Find the Ars Gouda."
-      }
     }
   ],
-  "updatedAt": "2026-11-29T21:26:30.153Z"
+  "updatedAt": "2026-12-05T00:50:47.076Z"
 }
