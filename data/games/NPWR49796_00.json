@@ -3,9 +3,9 @@
   "game": {
     "name": "MOUSE: P.I. For Hire",
     "platform": "PS5",
-    "progress": 38,
+    "progress": 52,
     "npCommunicationId": "NPWR49796_00",
-    "earnedCount": 18,
+    "earnedCount": 23,
     "totalCount": 35,
     "trophies": [
       {
@@ -86,8 +86,8 @@
         "description": "Find key clues in the Blue Betty case.",
         "type": "silver",
         "group": "default",
-        "earned": false,
-        "earnedDateTime": null
+        "earned": true,
+        "earnedDateTime": "2026-12-06T17:21:20Z"
       },
       {
         "id": 9,
@@ -140,8 +140,8 @@
         "description": "Find key clues in the Missing Magician case.",
         "type": "silver",
         "group": "default",
-        "earned": false,
-        "earnedDateTime": null
+        "earned": true,
+        "earnedDateTime": "2026-12-06T17:53:52Z"
       },
       {
         "id": 15,
@@ -149,8 +149,8 @@
         "description": "Complete every side job. Dot those i’s, detective.",
         "type": "silver",
         "group": "default",
-        "earned": false,
-        "earnedDateTime": null
+        "earned": true,
+        "earnedDateTime": "2026-12-06T17:56:50Z"
       },
       {
         "id": 16,
@@ -248,8 +248,8 @@
         "description": "Win one Baseball Cards match.",
         "type": "bronze",
         "group": "default",
-        "earned": false,
-        "earnedDateTime": null
+        "earned": true,
+        "earnedDateTime": "2026-12-06T18:04:11Z"
       },
       {
         "id": 27,
@@ -302,8 +302,8 @@
         "description": "Wrap up the Blue Betty case.",
         "type": "silver",
         "group": "default",
-        "earned": false,
-        "earnedDateTime": null
+        "earned": true,
+        "earnedDateTime": "2026-12-06T17:22:36Z"
       },
       {
         "id": 33,
@@ -325,5 +325,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-05T17:26:20.674Z"
+  "updatedAt": "2026-12-06T21:17:23.258Z"
 }

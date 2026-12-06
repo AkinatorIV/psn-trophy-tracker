@@ -2,6 +2,76 @@
   "psnId": "AkinatorII",
   "recent": [
     {
+      "earnedDateTime": "2026-12-06T18:04:11Z",
+      "game": {
+        "name": "MOUSE: P.I. For Hire",
+        "platform": "PS5",
+        "npCommunicationId": "NPWR49796_00"
+      },
+      "trophy": {
+        "id": 26,
+        "name": "Pocket Aces",
+        "type": "bronze",
+        "description": "Win one Baseball Cards match."
+      }
+    },
+    {
+      "earnedDateTime": "2026-12-06T17:56:50Z",
+      "game": {
+        "name": "MOUSE: P.I. For Hire",
+        "platform": "PS5",
+        "npCommunicationId": "NPWR49796_00"
+      },
+      "trophy": {
+        "id": 15,
+        "name": "Real Deal Gumshoe",
+        "type": "silver",
+        "description": "Complete every side job. Dot those i’s, detective."
+      }
+    },
+    {
+      "earnedDateTime": "2026-12-06T17:53:52Z",
+      "game": {
+        "name": "MOUSE: P.I. For Hire",
+        "platform": "PS5",
+        "npCommunicationId": "NPWR49796_00"
+      },
+      "trophy": {
+        "id": 14,
+        "name": "Misfortunes of the Missing Magician",
+        "type": "silver",
+        "description": "Find key clues in the Missing Magician case."
+      }
+    },
+    {
+      "earnedDateTime": "2026-12-06T17:22:36Z",
+      "game": {
+        "name": "MOUSE: P.I. For Hire",
+        "platform": "PS5",
+        "npCommunicationId": "NPWR49796_00"
+      },
+      "trophy": {
+        "id": 32,
+        "name": "Tinsel Boulevard",
+        "type": "silver",
+        "description": "Wrap up the Blue Betty case."
+      }
+    },
+    {
+      "earnedDateTime": "2026-12-06T17:21:20Z",
+      "game": {
+        "name": "MOUSE: P.I. For Hire",
+        "platform": "PS5",
+        "npCommunicationId": "NPWR49796_00"
+      },
+      "trophy": {
+        "id": 8,
+        "name": "Burdens of Blue Betty",
+        "type": "silver",
+        "description": "Find key clues in the Blue Betty case."
+      }
+    },
+    {
       "earnedDateTime": "2026-12-05T17:17:32Z",
       "game": {
         "name": "MOUSE: P.I. For Hire",
@@ -3430,77 +3500,7 @@
         "type": "bronze",
         "description": "Defeat a total of 3000 Skeletons."
       }
-    },
-    {
-      "earnedDateTime": "2026-08-29T18:47:21Z",
-      "game": {
-        "name": "Vampire Survivors",
-        "platform": "PS5",
-        "npCommunicationId": "NPWR42963_00"
-      },
-      "trophy": {
-        "id": 3,
-        "name": "Hyper Mad Forest",
-        "type": "silver",
-        "description": "Defeat the giant Blue Venus in the Mad Forest."
-      }
-    },
-    {
-      "earnedDateTime": "2026-08-29T18:47:21Z",
-      "game": {
-        "name": "Vampire Survivors",
-        "platform": "PS5",
-        "npCommunicationId": "NPWR42963_00"
-      },
-      "trophy": {
-        "id": 12,
-        "name": "Coffin: Mad Forest",
-        "type": "bronze",
-        "description": "Find and open the coffin in the Mad Forest."
-      }
-    },
-    {
-      "earnedDateTime": "2026-08-29T18:47:21Z",
-      "game": {
-        "name": "Vampire Survivors",
-        "platform": "PS5",
-        "npCommunicationId": "NPWR42963_00"
-      },
-      "trophy": {
-        "id": 43,
-        "name": "Hellfire",
-        "type": "bronze",
-        "description": "Evolve the Fire Wand."
-      }
-    },
-    {
-      "earnedDateTime": "2026-08-29T18:47:21Z",
-      "game": {
-        "name": "Vampire Survivors",
-        "platform": "PS5",
-        "npCommunicationId": "NPWR42963_00"
-      },
-      "trophy": {
-        "id": 47,
-        "name": "Thunder Loop",
-        "type": "bronze",
-        "description": "Evolve the Lightning Ring."
-      }
-    },
-    {
-      "earnedDateTime": "2026-08-29T18:47:21Z",
-      "game": {
-        "name": "Vampire Survivors",
-        "platform": "PS5",
-        "npCommunicationId": "NPWR42963_00"
-      },
-      "trophy": {
-        "id": 49,
-        "name": "NO FUTURE",
-        "type": "bronze",
-        "description": "Evolve the Runetracer."
-      }
     }
   ],
-  "updatedAt": "2026-12-05T17:26:20.687Z"
+  "updatedAt": "2026-12-06T21:17:23.271Z"
 }
