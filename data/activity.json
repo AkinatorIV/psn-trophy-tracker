@@ -2,6 +2,34 @@
   "psnId": "AkinatorII",
   "recent": [
     {
+      "earnedDateTime": "2026-12-11T17:21:52Z",
+      "game": {
+        "name": "MOUSE: P.I. For Hire",
+        "platform": "PS5",
+        "npCommunicationId": "NPWR49796_00"
+      },
+      "trophy": {
+        "id": 27,
+        "name": "Everybody Loves Rayguns",
+        "type": "gold",
+        "description": "Unlock X1 D-Mousifier - Spike-D’s “exclusive gun of sorts.”"
+      }
+    },
+    {
+      "earnedDateTime": "2026-12-11T16:08:33Z",
+      "game": {
+        "name": "MOUSE: P.I. For Hire",
+        "platform": "PS5",
+        "npCommunicationId": "NPWR49796_00"
+      },
+      "trophy": {
+        "id": 29,
+        "name": "Card Shark",
+        "type": "bronze",
+        "description": "Collect all Baseball Cards. A real gathering, innit?"
+      }
+    },
+    {
       "earnedDateTime": "2026-12-06T18:04:11Z",
       "game": {
         "name": "MOUSE: P.I. For Hire",
@@ -3472,35 +3500,7 @@
         "type": "bronze",
         "description": "Reach Level 50 with Gennaro."
       }
-    },
-    {
-      "earnedDateTime": "2026-08-29T18:48:13Z",
-      "game": {
-        "name": "Vampire Survivors",
-        "platform": "PS5",
-        "npCommunicationId": "NPWR42963_00"
-      },
-      "trophy": {
-        "id": 82,
-        "name": "Green Acres",
-        "type": "silver",
-        "description": "Unlock Hyper mode for 2 normal stages."
-      }
-    },
-    {
-      "earnedDateTime": "2026-08-29T18:47:21Z",
-      "game": {
-        "name": "Vampire Survivors",
-        "platform": "PS5",
-        "npCommunicationId": "NPWR42963_00"
-      },
-      "trophy": {
-        "id": 2,
-        "name": "Mortaccio",
-        "type": "bronze",
-        "description": "Defeat a total of 3000 Skeletons."
-      }
     }
   ],
-  "updatedAt": "2026-12-06T21:17:23.271Z"
+  "updatedAt": "2026-12-11T21:02:03.686Z"
 }

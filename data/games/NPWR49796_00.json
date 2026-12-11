@@ -3,9 +3,9 @@
   "game": {
     "name": "MOUSE: P.I. For Hire",
     "platform": "PS5",
-    "progress": 52,
+    "progress": 62,
     "npCommunicationId": "NPWR49796_00",
-    "earnedCount": 23,
+    "earnedCount": 25,
     "totalCount": 35,
     "trophies": [
       {
@@ -257,8 +257,8 @@
         "description": "Unlock X1 D-Mousifier - Spike-D’s “exclusive gun of sorts.”",
         "type": "gold",
         "group": "default",
-        "earned": false,
-        "earnedDateTime": null
+        "earned": true,
+        "earnedDateTime": "2026-12-11T17:21:52Z"
       },
       {
         "id": 28,
@@ -275,8 +275,8 @@
         "description": "Collect all Baseball Cards. A real gathering, innit?",
         "type": "bronze",
         "group": "default",
-        "earned": false,
-        "earnedDateTime": null
+        "earned": true,
+        "earnedDateTime": "2026-12-11T16:08:33Z"
       },
       {
         "id": 30,
@@ -325,5 +325,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-06T21:17:23.258Z"
+  "updatedAt": "2026-12-11T21:02:03.667Z"
 }
