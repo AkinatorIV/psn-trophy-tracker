@@ -2,6 +2,146 @@
   "psnId": "AkinatorII",
   "recent": [
     {
+      "earnedDateTime": "2026-12-12T01:21:50Z",
+      "game": {
+        "name": "MOUSE: P.I. For Hire",
+        "platform": "PS5",
+        "npCommunicationId": "NPWR49796_00"
+      },
+      "trophy": {
+        "id": 0,
+        "name": "The Platinum Falcon",
+        "type": "platinum",
+        "description": "All trophies acquired. The stuff that dreams are made of."
+      }
+    },
+    {
+      "earnedDateTime": "2026-12-12T01:21:50Z",
+      "game": {
+        "name": "MOUSE: P.I. For Hire",
+        "platform": "PS5",
+        "npCommunicationId": "NPWR49796_00"
+      },
+      "trophy": {
+        "id": 33,
+        "name": "Tip of the Cheeseberg",
+        "type": "gold",
+        "description": "Rest easy, detective. Case closed… or is it?"
+      }
+    },
+    {
+      "earnedDateTime": "2026-12-12T00:47:12Z",
+      "game": {
+        "name": "MOUSE: P.I. For Hire",
+        "platform": "PS5",
+        "npCommunicationId": "NPWR49796_00"
+      },
+      "trophy": {
+        "id": 12,
+        "name": "Extra! Extra!",
+        "type": "silver",
+        "description": "Collect all issues of the Mouseburg Herald. Even the weird ones."
+      }
+    },
+    {
+      "earnedDateTime": "2026-12-12T00:38:35Z",
+      "game": {
+        "name": "MOUSE: P.I. For Hire",
+        "platform": "PS5",
+        "npCommunicationId": "NPWR49796_00"
+      },
+      "trophy": {
+        "id": 2,
+        "name": "Tricks of the Trade",
+        "type": "silver",
+        "description": "Unlock all special abilities."
+      }
+    },
+    {
+      "earnedDateTime": "2026-12-12T00:37:09Z",
+      "game": {
+        "name": "MOUSE: P.I. For Hire",
+        "platform": "PS5",
+        "npCommunicationId": "NPWR49796_00"
+      },
+      "trophy": {
+        "id": 17,
+        "name": "The Prequel",
+        "type": "silver",
+        "description": "Collect all comic strips. Some things never change."
+      }
+    },
+    {
+      "earnedDateTime": "2026-12-12T00:31:49Z",
+      "game": {
+        "name": "MOUSE: P.I. For Hire",
+        "platform": "PS5",
+        "npCommunicationId": "NPWR49796_00"
+      },
+      "trophy": {
+        "id": 16,
+        "name": "We’ll B.A.N.G., ok?",
+        "type": "gold",
+        "description": "Upgrade every weapon to tier 3."
+      }
+    },
+    {
+      "earnedDateTime": "2026-12-12T00:20:48Z",
+      "game": {
+        "name": "MOUSE: P.I. For Hire",
+        "platform": "PS5",
+        "npCommunicationId": "NPWR49796_00"
+      },
+      "trophy": {
+        "id": 3,
+        "name": "Guns, Lots of Guns",
+        "type": "bronze",
+        "description": "Collect all non-corporate-locked weapon."
+      }
+    },
+    {
+      "earnedDateTime": "2026-12-12T00:01:16Z",
+      "game": {
+        "name": "MOUSE: P.I. For Hire",
+        "platform": "PS5",
+        "npCommunicationId": "NPWR49796_00"
+      },
+      "trophy": {
+        "id": 7,
+        "name": "So, Whodunit?",
+        "type": "silver",
+        "description": "Pin every clue to your evidence board."
+      }
+    },
+    {
+      "earnedDateTime": "2026-12-11T23:58:22Z",
+      "game": {
+        "name": "MOUSE: P.I. For Hire",
+        "platform": "PS5",
+        "npCommunicationId": "NPWR49796_00"
+      },
+      "trophy": {
+        "id": 1,
+        "name": "Smoked Cheese and Mirrors",
+        "type": "silver",
+        "description": "Wrap up the Missing Magician case."
+      }
+    },
+    {
+      "earnedDateTime": "2026-12-11T23:58:00Z",
+      "game": {
+        "name": "MOUSE: P.I. For Hire",
+        "platform": "PS5",
+        "npCommunicationId": "NPWR49796_00"
+      },
+      "trophy": {
+        "id": 6,
+        "name": "S’all in the Cards",
+        "type": "silver",
+        "description": "Win 30 Baseball Card matches. Home Run!"
+      }
+    },
+    {
       "earnedDateTime": "2026-12-11T17:21:52Z",
       "game": {
         "name": "MOUSE: P.I. For Hire",
@@ -3360,147 +3500,7 @@
         "type": "silver",
         "description": "Defeat the Giant Enemy Crab in Gallo Tower."
       }
-    },
-    {
-      "earnedDateTime": "2026-08-30T13:19:08Z",
-      "game": {
-        "name": "Vampire Survivors",
-        "platform": "PS5",
-        "npCommunicationId": "NPWR42963_00"
-      },
-      "trophy": {
-        "id": 73,
-        "name": "I - Gemini",
-        "type": "bronze",
-        "description": "Reach Level 50 with Pugnala."
-      }
-    },
-    {
-      "earnedDateTime": "2026-08-30T13:19:08Z",
-      "game": {
-        "name": "Vampire Survivors",
-        "platform": "PS5",
-        "npCommunicationId": "NPWR42963_00"
-      },
-      "trophy": {
-        "id": 97,
-        "name": "Phiera Der Tuphello",
-        "type": "bronze",
-        "description": "Survive 10 minutes with Pugnala."
-      }
-    },
-    {
-      "earnedDateTime": "2026-08-30T13:19:08Z",
-      "game": {
-        "name": "Vampire Survivors",
-        "platform": "PS5",
-        "npCommunicationId": "NPWR42963_00"
-      },
-      "trophy": {
-        "id": 99,
-        "name": "Eight The Sparrow",
-        "type": "bronze",
-        "description": "Survive 15 minutes with Pugnala."
-      }
-    },
-    {
-      "earnedDateTime": "2026-08-30T13:19:08Z",
-      "game": {
-        "name": "Vampire Survivors",
-        "platform": "PS5",
-        "npCommunicationId": "NPWR42963_00"
-      },
-      "trophy": {
-        "id": 109,
-        "name": "Krochi",
-        "type": "silver",
-        "description": "Defeat a total of 100000 enemies."
-      }
-    },
-    {
-      "earnedDateTime": "2026-08-29T19:26:29Z",
-      "game": {
-        "name": "Vampire Survivors",
-        "platform": "PS5",
-        "npCommunicationId": "NPWR42963_00"
-      },
-      "trophy": {
-        "id": 83,
-        "name": "The Bone Zone",
-        "type": "silver",
-        "description": "Unlock Hyper mode for 3 normal stages."
-      }
-    },
-    {
-      "earnedDateTime": "2026-08-29T19:26:10Z",
-      "game": {
-        "name": "Vampire Survivors",
-        "platform": "PS5",
-        "npCommunicationId": "NPWR42963_00"
-      },
-      "trophy": {
-        "id": 9,
-        "name": "Hyper Dairy Plant",
-        "type": "silver",
-        "description": "Defeat the Sword Guardian in the Dairy Plant."
-      }
-    },
-    {
-      "earnedDateTime": "2026-08-29T19:26:10Z",
-      "game": {
-        "name": "Vampire Survivors",
-        "platform": "PS5",
-        "npCommunicationId": "NPWR42963_00"
-      },
-      "trophy": {
-        "id": 11,
-        "name": "Coffin: Dairy Plant",
-        "type": "bronze",
-        "description": "Find and open the coffin in the Dairy Plant."
-      }
-    },
-    {
-      "earnedDateTime": "2026-08-29T19:26:10Z",
-      "game": {
-        "name": "Vampire Survivors",
-        "platform": "PS5",
-        "npCommunicationId": "NPWR42963_00"
-      },
-      "trophy": {
-        "id": 15,
-        "name": "Gallo Tower",
-        "type": "bronze",
-        "description": "Reach Level 60 in the Dairy Plant."
-      }
-    },
-    {
-      "earnedDateTime": "2026-08-29T19:26:10Z",
-      "game": {
-        "name": "Vampire Survivors",
-        "platform": "PS5",
-        "npCommunicationId": "NPWR42963_00"
-      },
-      "trophy": {
-        "id": 46,
-        "name": "Thousand Edge",
-        "type": "bronze",
-        "description": "Evolve the Knife."
-      }
-    },
-    {
-      "earnedDateTime": "2026-08-29T19:26:10Z",
-      "game": {
-        "name": "Vampire Survivors",
-        "platform": "PS5",
-        "npCommunicationId": "NPWR42963_00"
-      },
-      "trophy": {
-        "id": 66,
-        "name": "VII - Iron Blue Will",
-        "type": "bronze",
-        "description": "Reach Level 50 with Gennaro."
-      }
     }
   ],
-  "updatedAt": "2026-12-11T21:02:03.686Z"
+  "updatedAt": "2026-12-12T10:57:17.747Z"
 }
