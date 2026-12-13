@@ -2,6 +2,20 @@
   "psnId": "AkinatorII",
   "recent": [
     {
+      "earnedDateTime": "2026-12-12T14:45:17Z",
+      "game": {
+        "name": "Grand Theft Auto VI",
+        "platform": "PS5",
+        "npCommunicationId": "NPWR21085_00"
+      },
+      "trophy": {
+        "id": 1,
+        "name": "Just Like Paradise",
+        "type": "bronze",
+        "description": "Complete Gone Fishing."
+      }
+    },
+    {
       "earnedDateTime": "2026-12-12T01:21:50Z",
       "game": {
         "name": "MOUSE: P.I. For Hire",
@@ -3486,21 +3500,7 @@
         "type": "bronze",
         "description": "Fill 60 entries in the Collection."
       }
-    },
-    {
-      "earnedDateTime": "2026-08-30T13:19:08Z",
-      "game": {
-        "name": "Vampire Survivors",
-        "platform": "PS5",
-        "npCommunicationId": "NPWR42963_00"
-      },
-      "trophy": {
-        "id": 13,
-        "name": "Hyper Gallo Tower",
-        "type": "silver",
-        "description": "Defeat the Giant Enemy Crab in Gallo Tower."
-      }
     }
   ],
-  "updatedAt": "2026-12-12T10:57:17.747Z"
+  "updatedAt": "2026-12-13T02:31:59.878Z"
 }

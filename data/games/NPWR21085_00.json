@@ -1,0 +1,509 @@
+{
+  "psnId": "AkinatorII",
+  "game": {
+    "name": "Grand Theft Auto VI",
+    "platform": "PS5",
+    "progress": 1,
+    "npCommunicationId": "NPWR21085_00",
+    "earnedCount": 1,
+    "totalCount": 55,
+    "trophies": [
+      {
+        "id": 0,
+        "name": "Vice Got a Price!",
+        "description": "Congratulations! You're a Leonida Legend.",
+        "type": "platinum",
+        "group": "default",
+        "earned": false,
+        "earnedDateTime": null
+      },
+      {
+        "id": 1,
+        "name": "Just Like Paradise",
+        "description": "Complete Gone Fishing.",
+        "type": "bronze",
+        "group": "default",
+        "earned": true,
+        "earnedDateTime": "2026-12-12T14:45:17Z"
+      },
+      {
+        "id": 2,
+        "name": "Paradise Lost",
+        "description": "Complete Chapter 1.",
+        "type": "bronze",
+        "group": "default",
+        "earned": false,
+        "earnedDateTime": null
+      },
+      {
+        "id": 3,
+        "name": "T**s Ass Drug Money",
+        "description": "Complete Chapter 2.",
+        "type": "bronze",
+        "group": "default",
+        "earned": false,
+        "earnedDateTime": null
+      },
+      {
+        "id": 4,
+        "name": "Vice City, Baby!",
+        "description": "Complete Chapter 3.",
+        "type": "bronze",
+        "group": "default",
+        "earned": false,
+        "earnedDateTime": null
+      },
+      {
+        "id": 5,
+        "name": "Top Of The World, Ma",
+        "description": "Complete Chapter 4.",
+        "type": "bronze",
+        "group": "default",
+        "earned": false,
+        "earnedDateTime": null
+      },
+      {
+        "id": 6,
+        "name": "You Gotta Know When to Get Off",
+        "description": "Complete the final mission.",
+        "type": "gold",
+        "group": "default",
+        "earned": false,
+        "earnedDateTime": null
+      },
+      {
+        "id": 7,
+        "name": "Trust",
+        "description": "Complete Breakfast Run.",
+        "type": "bronze",
+        "group": "default",
+        "earned": false,
+        "earnedDateTime": null
+      },
+      {
+        "id": 8,
+        "name": "Break the Bank",
+        "description": "Complete The Cartel Heist.",
+        "type": "bronze",
+        "group": "default",
+        "earned": false,
+        "earnedDateTime": null
+      },
+      {
+        "id": 9,
+        "name": "Family Matters",
+        "description": "Complete Child's Play.",
+        "type": "bronze",
+        "group": "default",
+        "earned": false,
+        "earnedDateTime": null
+      },
+      {
+        "id": 10,
+        "name": "DWNFALL",
+        "description": "Complete Headliners.",
+        "type": "bronze",
+        "group": "default",
+        "earned": false,
+        "earnedDateTime": null
+      },
+      {
+        "id": 11,
+        "name": "Hi-Jacked",
+        "description": "Complete VCIA Takedown.",
+        "type": "bronze",
+        "group": "default",
+        "earned": false,
+        "earnedDateTime": null
+      },
+      {
+        "id": 12,
+        "name": "Snow Storm",
+        "description": "Complete Operation Savage Glory.",
+        "type": "bronze",
+        "group": "default",
+        "earned": false,
+        "earnedDateTime": null
+      },
+      {
+        "id": 13,
+        "name": "A Long Road",
+        "description": "Attain 100% Completion.",
+        "type": "gold",
+        "group": "default",
+        "earned": false,
+        "earnedDateTime": null
+      },
+      {
+        "id": 14,
+        "name": "Cunning Stunts",
+        "description": "Complete 250 Stunts.",
+        "type": "silver",
+        "group": "default",
+        "earned": false,
+        "earnedDateTime": null
+      },
+      {
+        "id": 15,
+        "name": "Master of None",
+        "description": "Try each type of activity once.",
+        "type": "bronze",
+        "group": "default",
+        "earned": false,
+        "earnedDateTime": null
+      },
+      {
+        "id": 16,
+        "name": "The Shootist",
+        "description": "Earn a gold medal in all Shooting Range challenges.",
+        "type": "silver",
+        "group": "default",
+        "earned": false,
+        "earnedDateTime": null
+      },
+      {
+        "id": 17,
+        "name": "Top Fun",
+        "description": "Win a Top Fun Drone Race at every location.",
+        "type": "bronze",
+        "group": "default",
+        "earned": false,
+        "earnedDateTime": null
+      },
+      {
+        "id": 18,
+        "name": "Earn Cash, Not Kudos",
+        "description": "Win 20 different races.",
+        "type": "bronze",
+        "group": "default",
+        "earned": false,
+        "earnedDateTime": null
+      },
+      {
+        "id": 19,
+        "name": "Baited My Tackle",
+        "description": "Beat Cal in a fishing challenge.",
+        "type": "bronze",
+        "group": "default",
+        "earned": false,
+        "earnedDateTime": null
+      },
+      {
+        "id": 20,
+        "name": "Stick Fiddler",
+        "description": "Complete an arcade game.",
+        "type": "bronze",
+        "group": "default",
+        "earned": false,
+        "earnedDateTime": null
+      },
+      {
+        "id": 21,
+        "name": "Road to Rehabilitation",
+        "description": "Complete the final mission for Andy.",
+        "type": "bronze",
+        "group": "default",
+        "earned": false,
+        "earnedDateTime": null
+      },
+      {
+        "id": 22,
+        "name": "This Was No Boat Accident",
+        "description": "Complete the final mission for Kenton.",
+        "type": "bronze",
+        "group": "default",
+        "earned": false,
+        "earnedDateTime": null
+      },
+      {
+        "id": 23,
+        "name": "The Lone Rider",
+        "description": "Complete the final mission for Billy.",
+        "type": "bronze",
+        "group": "default",
+        "earned": false,
+        "earnedDateTime": null
+      },
+      {
+        "id": 24,
+        "name": "Strangers & Freaks",
+        "description": "Complete 8 mission strands for strangers across the state of Leonida.",
+        "type": "silver",
+        "group": "default",
+        "earned": false,
+        "earnedDateTime": null
+      },
+      {
+        "id": 25,
+        "name": "Supply & Demand",
+        "description": "Complete the final mission for Randy.",
+        "type": "bronze",
+        "group": "default",
+        "earned": false,
+        "earnedDateTime": null
+      },
+      {
+        "id": 26,
+        "name": "Spin On This!",
+        "description": "Complete the final mission for Tyrone.",
+        "type": "bronze",
+        "group": "default",
+        "earned": false,
+        "earnedDateTime": null
+      },
+      {
+        "id": 27,
+        "name": "Positive Mental Attitude",
+        "description": "Meditate at every spot across Leonida.",
+        "type": "bronze",
+        "group": "default",
+        "earned": false,
+        "earnedDateTime": null
+      },
+      {
+        "id": 28,
+        "name": "Fair Game",
+        "description": "Hunt a unique animal for Bret.",
+        "type": "bronze",
+        "group": "default",
+        "earned": false,
+        "earnedDateTime": null
+      },
+      {
+        "id": 29,
+        "name": "Don't Touch My Deck",
+        "description": "Complete 3 Collectible Card sets.",
+        "type": "silver",
+        "group": "default",
+        "earned": false,
+        "earnedDateTime": null
+      },
+      {
+        "id": 30,
+        "name": "You WAiNKer!",
+        "description": "WAiNK It at 100 locations.",
+        "type": "silver",
+        "group": "default",
+        "earned": false,
+        "earnedDateTime": null
+      },
+      {
+        "id": 31,
+        "name": "One Last Thing",
+        "description": "Complete 50 Challenges.",
+        "type": "bronze",
+        "group": "default",
+        "earned": false,
+        "earnedDateTime": null
+      },
+      {
+        "id": 32,
+        "name": "Hot Together",
+        "description": "Lose a 4 star Wanted Level with your partner and escape the heat.",
+        "type": "bronze",
+        "group": "default",
+        "earned": false,
+        "earnedDateTime": null
+      },
+      {
+        "id": 33,
+        "name": "Retail Therapy",
+        "description": "Rob 3 shops back-to-back with your partner without losing your Wanted Level.",
+        "type": "bronze",
+        "group": "default",
+        "earned": false,
+        "earnedDateTime": null
+      },
+      {
+        "id": 34,
+        "name": "Whip It Good",
+        "description": "Discover 100 vehicles.",
+        "type": "bronze",
+        "group": "default",
+        "earned": false,
+        "earnedDateTime": null
+      },
+      {
+        "id": 35,
+        "name": "Gunslinger",
+        "description": "Take down 5 enemies in a single use of Combat Focus.",
+        "type": "bronze",
+        "group": "default",
+        "earned": false,
+        "earnedDateTime": null
+      },
+      {
+        "id": 36,
+        "name": "Catch Me If You Can",
+        "description": "Make an unscheduled departure at VCIA.",
+        "type": "bronze",
+        "group": "default",
+        "earned": false,
+        "earnedDateTime": null
+      },
+      {
+        "id": 37,
+        "name": "Challenging Tank",
+        "description": "Kinda hot in these Rhinos.",
+        "type": "bronze",
+        "group": "default",
+        "earned": false,
+        "earnedDateTime": null
+      },
+      {
+        "id": 38,
+        "name": "Sneakthief",
+        "description": "Rob a jewelry store without being detected.",
+        "type": "bronze",
+        "group": "default",
+        "earned": false,
+        "earnedDateTime": null
+      },
+      {
+        "id": 39,
+        "name": "Maximum Withdrawal",
+        "description": "Rob 5 Bank Vaults and escape.",
+        "type": "silver",
+        "group": "default",
+        "earned": false,
+        "earnedDateTime": null
+      },
+      {
+        "id": 40,
+        "name": "A Classic Blitz Play",
+        "description": "Rob an Armored Truck and escape.",
+        "type": "bronze",
+        "group": "default",
+        "earned": false,
+        "earnedDateTime": null
+      },
+      {
+        "id": 41,
+        "name": "The Goodtime State",
+        "description": "Explore all of Leonida.",
+        "type": "bronze",
+        "group": "default",
+        "earned": false,
+        "earnedDateTime": null
+      },
+      {
+        "id": 42,
+        "name": "Pest Control",
+        "description": "Rob an Illegal Operation belonging to each gang.",
+        "type": "bronze",
+        "group": "default",
+        "earned": false,
+        "earnedDateTime": null
+      },
+      {
+        "id": 43,
+        "name": "In The Beginning…",
+        "description": "Enjoy a cocktail with a view on Ocean Beach.",
+        "type": "bronze",
+        "group": "default",
+        "earned": false,
+        "earnedDateTime": null
+      },
+      {
+        "id": 44,
+        "name": "Capital Offense",
+        "description": "Smash your way out of a vehicle showroom in classic style.",
+        "type": "bronze",
+        "group": "default",
+        "earned": false,
+        "earnedDateTime": null
+      },
+      {
+        "id": 45,
+        "name": "Let’s Go Bowling",
+        "description": "Follow-through at the Kolt & Associates' bowling alley.",
+        "type": "bronze",
+        "group": "default",
+        "earned": false,
+        "earnedDateTime": null
+      },
+      {
+        "id": 46,
+        "name": "Personal Best",
+        "description": "A partnership with mass appeal.",
+        "type": "bronze",
+        "group": "default",
+        "earned": false,
+        "earnedDateTime": null
+      },
+      {
+        "id": 47,
+        "name": "Actions Speak Louder",
+        "description": "Choices made (for better or worse).",
+        "type": "bronze",
+        "group": "default",
+        "earned": false,
+        "earnedDateTime": null
+      },
+      {
+        "id": 48,
+        "name": "Bad Luck, I Guess",
+        "description": "Second time's the charm.",
+        "type": "bronze",
+        "group": "default",
+        "earned": false,
+        "earnedDateTime": null
+      },
+      {
+        "id": 49,
+        "name": "The Truth Is Out There",
+        "description": "What the hell just happened?",
+        "type": "bronze",
+        "group": "default",
+        "earned": false,
+        "earnedDateTime": null
+      },
+      {
+        "id": 50,
+        "name": "Ten Pin",
+        "description": "Bowl 'em over with a melee drive-by.",
+        "type": "bronze",
+        "group": "default",
+        "earned": false,
+        "earnedDateTime": null
+      },
+      {
+        "id": 51,
+        "name": "Dime on the Dollar",
+        "description": "Earn $250,000 laundering Marked Bills through your contacts.",
+        "type": "bronze",
+        "group": "default",
+        "earned": false,
+        "earnedDateTime": null
+      },
+      {
+        "id": 52,
+        "name": "Treat Yo Self",
+        "description": "Spend $100,000 across all shops.",
+        "type": "bronze",
+        "group": "default",
+        "earned": false,
+        "earnedDateTime": null
+      },
+      {
+        "id": 53,
+        "name": "Little Boxes",
+        "description": "Purchase all garage properties.",
+        "type": "bronze",
+        "group": "default",
+        "earned": false,
+        "earnedDateTime": null
+      },
+      {
+        "id": 54,
+        "name": "On the Spot",
+        "description": "Register 10 vehicles to the Scooter Bros app.",
+        "type": "bronze",
+        "group": "default",
+        "earned": false,
+        "earnedDateTime": null
+      }
+    ]
+  },
+  "updatedAt": "2026-12-13T02:31:59.856Z"
+}
