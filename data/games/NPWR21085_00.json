@@ -3,9 +3,9 @@
   "game": {
     "name": "Grand Theft Auto VI",
     "platform": "PS5",
-    "progress": 1,
+    "progress": 2,
     "npCommunicationId": "NPWR21085_00",
-    "earnedCount": 1,
+    "earnedCount": 2,
     "totalCount": 55,
     "trophies": [
       {
@@ -194,8 +194,8 @@
         "description": "Complete an arcade game.",
         "type": "bronze",
         "group": "default",
-        "earned": false,
-        "earnedDateTime": null
+        "earned": true,
+        "earnedDateTime": "2026-12-14T17:23:25Z"
       },
       {
         "id": 21,
@@ -505,5 +505,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-13T02:31:59.856Z"
+  "updatedAt": "2026-12-15T02:43:46.498Z"
 }

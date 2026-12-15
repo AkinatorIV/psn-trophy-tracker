@@ -2,6 +2,20 @@
   "psnId": "AkinatorII",
   "recent": [
     {
+      "earnedDateTime": "2026-12-14T17:23:25Z",
+      "game": {
+        "name": "Grand Theft Auto VI",
+        "platform": "PS5",
+        "npCommunicationId": "NPWR21085_00"
+      },
+      "trophy": {
+        "id": 20,
+        "name": "Stick Fiddler",
+        "type": "bronze",
+        "description": "Complete an arcade game."
+      }
+    },
+    {
       "earnedDateTime": "2026-12-12T14:45:17Z",
       "game": {
         "name": "Grand Theft Auto VI",
@@ -3486,21 +3500,7 @@
         "type": "bronze",
         "description": "Earn 5000 coins in a single run."
       }
-    },
-    {
-      "earnedDateTime": "2026-08-30T13:19:09Z",
-      "game": {
-        "name": "Vampire Survivors",
-        "platform": "PS5",
-        "npCommunicationId": "NPWR42963_00"
-      },
-      "trophy": {
-        "id": 137,
-        "name": "Banish 1",
-        "type": "bronze",
-        "description": "Fill 60 entries in the Collection."
-      }
     }
   ],
-  "updatedAt": "2026-12-13T02:31:59.878Z"
+  "updatedAt": "2026-12-15T02:43:46.519Z"
 }
