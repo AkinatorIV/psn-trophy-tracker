@@ -3,10 +3,10 @@
   "game": {
     "name": "Vampire Survivors",
     "platform": "PS5",
-    "progress": 47,
+    "progress": 46,
     "npCommunicationId": "NPWR42963_00",
     "earnedCount": 141,
-    "totalCount": 284,
+    "totalCount": 296,
     "trophies": [
       {
         "id": 0,
@@ -2563,8 +2563,116 @@
         "group": "029",
         "earned": false,
         "earnedDateTime": null
+      },
+      {
+        "id": 284,
+        "name": "EXTRA: Biggus Discus",
+        "description": "Find 40 Gilded Clovers.",
+        "type": "bronze",
+        "group": "030",
+        "earned": false,
+        "earnedDateTime": null
+      },
+      {
+        "id": 285,
+        "name": "EXTRA: Mart-Hello",
+        "description": "Get Mart-Hello to Level 7.",
+        "type": "bronze",
+        "group": "030",
+        "earned": false,
+        "earnedDateTime": null
+      },
+      {
+        "id": 286,
+        "name": "EXTRA: Hammer-Dah",
+        "description": "Evolve the Mart-Hello.",
+        "type": "bronze",
+        "group": "030",
+        "earned": false,
+        "earnedDateTime": null
+      },
+      {
+        "id": 287,
+        "name": "EXTRA: Amberborne",
+        "description": "Survive 20 minutes in Biggus Discus.",
+        "type": "bronze",
+        "group": "030",
+        "earned": false,
+        "earnedDateTime": null
+      },
+      {
+        "id": 288,
+        "name": "EXTRA: XIV - Jaws of a Golden Sky",
+        "description": "Remain invulnerable for 30 seconds with Amberborne.",
+        "type": "bronze",
+        "group": "030",
+        "earned": false,
+        "earnedDateTime": null
+      },
+      {
+        "id": 289,
+        "name": "EXTRA: Antipyretic",
+        "description": "Deal a lot of damage to the Wall of Greed to find the Antipyretic.",
+        "type": "bronze",
+        "group": "030",
+        "earned": false,
+        "earnedDateTime": null
+      },
+      {
+        "id": 290,
+        "name": "EXTRA: Amimic",
+        "description": "Find an Amimic in Biggus Discus.",
+        "type": "bronze",
+        "group": "030",
+        "earned": false,
+        "earnedDateTime": null
+      },
+      {
+        "id": 291,
+        "name": "EXTRA: Garneton",
+        "description": "Defeat 1999 self-destructing enemies.",
+        "type": "bronze",
+        "group": "030",
+        "earned": false,
+        "earnedDateTime": null
+      },
+      {
+        "id": 292,
+        "name": "EXTRA: Cannone Ladonna",
+        "description": "Evolve the Garneton.",
+        "type": "bronze",
+        "group": "030",
+        "earned": false,
+        "earnedDateTime": null
+      },
+      {
+        "id": 293,
+        "name": "EXTRA: VII - Colorful Wall",
+        "description": "Deal a total of 1000000 damage with Cannone Ladonna's timed explosions.",
+        "type": "bronze",
+        "group": "030",
+        "earned": false,
+        "earnedDateTime": null
+      },
+      {
+        "id": 294,
+        "name": "EXTRA: MP Shout",
+        "description": "Find the MP Shout in Biggus Discus.",
+        "type": "bronze",
+        "group": "030",
+        "earned": false,
+        "earnedDateTime": null
+      },
+      {
+        "id": 295,
+        "name": "EXTRA: Everything to Lose",
+        "description": "Find the Haunted Treasury in Moongoright and raid it for 1000000 coins.",
+        "type": "bronze",
+        "group": "030",
+        "earned": false,
+        "earnedDateTime": null
       }
     ]
   },
-  "updatedAt": "2026-09-09T22:24:52.100Z"
+  "updatedAt": "2026-12-15T22:10:25.031Z"
 }
