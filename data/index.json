@@ -8,7 +8,7 @@
       "npCommunicationId": "NPWR21085_00",
       "name": "Grand Theft Auto VI",
       "platform": "PS5",
-      "progress": 2,
+      "progress": 4,
       "definedTrophies": {
         "bronze": 46,
         "silver": 6,
@@ -16,12 +16,12 @@
         "platinum": 1
       },
       "earnedTrophies": {
-        "bronze": 2,
+        "bronze": 3,
         "silver": 0,
         "gold": 0,
         "platinum": 0
       },
-      "lastUpdatedDateTime": "2026-12-20T20:34:05Z",
+      "lastUpdatedDateTime": "2026-12-20T22:01:05Z",
       "detailsPath": "data/games/NPWR21085_00.json"
     },
     {
@@ -1125,5 +1125,5 @@
       "detailsPath": "data/games/NPWR26546_00.json"
     }
   ],
-  "updatedAt": "2026-12-20T20:47:34.207Z"
+  "updatedAt": "2026-12-20T23:56:32.297Z"
 }

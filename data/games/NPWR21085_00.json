@@ -3,9 +3,9 @@
   "game": {
     "name": "Grand Theft Auto VI",
     "platform": "PS5",
-    "progress": 2,
+    "progress": 4,
     "npCommunicationId": "NPWR21085_00",
-    "earnedCount": 2,
+    "earnedCount": 3,
     "totalCount": 55,
     "trophies": [
       {
@@ -32,8 +32,8 @@
         "description": "Complete Chapter 1.",
         "type": "bronze",
         "group": "default",
-        "earned": false,
-        "earnedDateTime": null
+        "earned": true,
+        "earnedDateTime": "2026-12-20T20:56:05Z"
       },
       {
         "id": 3,
@@ -505,5 +505,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-15T02:43:46.498Z"
+  "updatedAt": "2026-12-20T23:56:32.295Z"
 }

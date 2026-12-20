@@ -2,6 +2,20 @@
   "psnId": "AkinatorII",
   "recent": [
     {
+      "earnedDateTime": "2026-12-20T20:56:05Z",
+      "game": {
+        "name": "Grand Theft Auto VI",
+        "platform": "PS5",
+        "npCommunicationId": "NPWR21085_00"
+      },
+      "trophy": {
+        "id": 2,
+        "name": "Paradise Lost",
+        "type": "bronze",
+        "description": "Complete Chapter 1."
+      }
+    },
+    {
       "earnedDateTime": "2026-12-14T17:23:25Z",
       "game": {
         "name": "Grand Theft Auto VI",
@@ -3486,21 +3500,7 @@
         "type": "bronze",
         "description": "Evolve the Whip."
       }
-    },
-    {
-      "earnedDateTime": "2026-08-30T13:19:09Z",
-      "game": {
-        "name": "Vampire Survivors",
-        "platform": "PS5",
-        "npCommunicationId": "NPWR42963_00"
-      },
-      "trophy": {
-        "id": 111,
-        "name": "Dommario",
-        "type": "bronze",
-        "description": "Earn 5000 coins in a single run."
-      }
     }
   ],
-  "updatedAt": "2026-12-15T02:43:46.519Z"
+  "updatedAt": "2026-12-20T23:56:32.321Z"
 }
