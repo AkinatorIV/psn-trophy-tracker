@@ -2,6 +2,20 @@
   "psnId": "AkinatorII",
   "recent": [
     {
+      "earnedDateTime": "2026-12-21T22:31:32Z",
+      "game": {
+        "name": "Grand Theft Auto VI",
+        "platform": "PS5",
+        "npCommunicationId": "NPWR21085_00"
+      },
+      "trophy": {
+        "id": 7,
+        "name": "Trust",
+        "type": "bronze",
+        "description": "Complete Breakfast Run."
+      }
+    },
+    {
       "earnedDateTime": "2026-12-20T20:56:05Z",
       "game": {
         "name": "Grand Theft Auto VI",
@@ -3486,21 +3500,7 @@
         "type": "silver",
         "description": "Unlock Hyper mode for 4 normal stages."
       }
-    },
-    {
-      "earnedDateTime": "2026-08-30T13:19:09Z",
-      "game": {
-        "name": "Vampire Survivors",
-        "platform": "PS5",
-        "npCommunicationId": "NPWR42963_00"
-      },
-      "trophy": {
-        "id": 53,
-        "name": "Bloody Tear",
-        "type": "bronze",
-        "description": "Evolve the Whip."
-      }
     }
   ],
-  "updatedAt": "2026-12-20T23:56:32.321Z"
+  "updatedAt": "2026-12-22T02:07:54.442Z"
 }

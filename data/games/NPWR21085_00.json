@@ -3,9 +3,9 @@
   "game": {
     "name": "Grand Theft Auto VI",
     "platform": "PS5",
-    "progress": 4,
+    "progress": 5,
     "npCommunicationId": "NPWR21085_00",
-    "earnedCount": 3,
+    "earnedCount": 4,
     "totalCount": 55,
     "trophies": [
       {
@@ -77,8 +77,8 @@
         "description": "Complete Breakfast Run.",
         "type": "bronze",
         "group": "default",
-        "earned": false,
-        "earnedDateTime": null
+        "earned": true,
+        "earnedDateTime": "2026-12-21T22:31:32Z"
       },
       {
         "id": 8,
@@ -505,5 +505,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-20T23:56:32.295Z"
+  "updatedAt": "2026-12-22T02:07:54.424Z"
 }
