@@ -3,9 +3,9 @@
   "game": {
     "name": "Grand Theft Auto VI",
     "platform": "PS5",
-    "progress": 5,
+    "progress": 7,
     "npCommunicationId": "NPWR21085_00",
-    "earnedCount": 4,
+    "earnedCount": 5,
     "totalCount": 55,
     "trophies": [
       {
@@ -419,8 +419,8 @@
         "description": "Follow-through at the Kolt & Associates' bowling alley.",
         "type": "bronze",
         "group": "default",
-        "earned": false,
-        "earnedDateTime": null
+        "earned": true,
+        "earnedDateTime": "2026-12-22T16:05:47Z"
       },
       {
         "id": 46,
@@ -505,5 +505,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-22T02:07:54.424Z"
+  "updatedAt": "2026-12-22T16:13:10.834Z"
 }
