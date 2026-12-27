@@ -2,6 +2,20 @@
   "psnId": "AkinatorII",
   "recent": [
     {
+      "earnedDateTime": "2026-12-27T16:25:43Z",
+      "game": {
+        "name": "Grand Theft Auto VI",
+        "platform": "PS5",
+        "npCommunicationId": "NPWR21085_00"
+      },
+      "trophy": {
+        "id": 32,
+        "name": "Hot Together",
+        "type": "bronze",
+        "description": "Lose a 4 star Wanted Level with your partner and escape the heat."
+      }
+    },
+    {
       "earnedDateTime": "2026-12-22T21:40:33Z",
       "game": {
         "name": "Grand Theft Auto VI",
@@ -3486,21 +3500,7 @@
         "type": "bronze",
         "description": "Reach Level 80 in the Gallo Tower."
       }
-    },
-    {
-      "earnedDateTime": "2026-08-30T14:13:25Z",
-      "game": {
-        "name": "Vampire Survivors",
-        "platform": "PS5",
-        "npCommunicationId": "NPWR42963_00"
-      },
-      "trophy": {
-        "id": 56,
-        "name": "Gorgeous Moon",
-        "type": "silver",
-        "description": "Evolve the Pentagram."
-      }
     }
   ],
-  "updatedAt": "2026-12-23T01:32:58.762Z"
+  "updatedAt": "2026-12-27T20:38:41.450Z"
 }

@@ -3,9 +3,9 @@
   "game": {
     "name": "Grand Theft Auto VI",
     "platform": "PS5",
-    "progress": 8,
+    "progress": 10,
     "npCommunicationId": "NPWR21085_00",
-    "earnedCount": 6,
+    "earnedCount": 7,
     "totalCount": 55,
     "trophies": [
       {
@@ -302,8 +302,8 @@
         "description": "Lose a 4 star Wanted Level with your partner and escape the heat.",
         "type": "bronze",
         "group": "default",
-        "earned": false,
-        "earnedDateTime": null
+        "earned": true,
+        "earnedDateTime": "2026-12-27T16:25:43Z"
       },
       {
         "id": 33,
@@ -505,5 +505,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-23T01:32:58.737Z"
+  "updatedAt": "2026-12-27T20:38:41.420Z"
 }
