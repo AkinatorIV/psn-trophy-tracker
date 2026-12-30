@@ -3,9 +3,9 @@
   "game": {
     "name": "Grand Theft Auto VI",
     "platform": "PS5",
-    "progress": 10,
+    "progress": 12,
     "npCommunicationId": "NPWR21085_00",
-    "earnedCount": 7,
+    "earnedCount": 9,
     "totalCount": 55,
     "trophies": [
       {
@@ -320,8 +320,8 @@
         "description": "Discover 100 vehicles.",
         "type": "bronze",
         "group": "default",
-        "earned": false,
-        "earnedDateTime": null
+        "earned": true,
+        "earnedDateTime": "2026-12-29T23:01:51Z"
       },
       {
         "id": 35,
@@ -356,8 +356,8 @@
         "description": "Rob a jewelry store without being detected.",
         "type": "bronze",
         "group": "default",
-        "earned": false,
-        "earnedDateTime": null
+        "earned": true,
+        "earnedDateTime": "2026-12-29T22:55:05Z"
       },
       {
         "id": 39,
@@ -505,5 +505,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-27T20:38:41.420Z"
+  "updatedAt": "2026-12-30T02:45:56.755Z"
 }
