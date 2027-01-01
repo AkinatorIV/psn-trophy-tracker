@@ -1,9 +1,11 @@
 {
   "psnId": "AkinatorII",
-  "healthy": true,
-  "checkedAt": "2026-12-31T18:10:07.838Z",
+  "healthy": false,
+  "checkedAt": "2027-01-01T03:55:40.294Z",
   "lastSuccessfulSync": "2026-12-31T18:10:07.838Z",
   "totalGames": 56,
   "detailedGames": 56,
-  "lastError": null
+  "lastError": {
+    "message": "\n      There was a problem retrieving your PSN access code. Is your NPSSO code valid?\n      To get a new NPSSO code, visit https://ca.account.sony.com/api/v1/ssocookie.\n    "
+  }
 }
